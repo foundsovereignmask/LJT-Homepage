@@ -16,6 +16,7 @@ First-year PhD candidate at HKUST NLP Group.
 
 - Ph.D. in Computer Science (2024-Present) at Hong Kong University of Science and Technology
 - B.Eng. (2020-2024) at Shanghai Jiao Tong University
+- Zhiyuan Honor Scholarship at Shanghai Jiao Tong University
 
 ## Research Experience
 
